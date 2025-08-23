@@ -1,2 +1,0 @@
-"Olá mundo!"
-"Minhas comidas favoritas são: frutas, ovo,pizza,sushi,carne,lasanha."
